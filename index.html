@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu te amo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="apresentacao">
+        <h1>Oi amor, tudo bem?</h1>
+        <p>Eu queria te falar que te amo muito e que estou muito feliz de ter você na minha vida.</p>
+        <p>Eu sei que não sou muito bom com palavras, mas é por isso que eu vou usar um dos meus dons para te mostrar o quanto eu te amo.</p>
+        <p>Vou te mostrar o quanto eu te amo com um buquê de flores, e quem diria que seria digital não é mesmo?</p>
+        <div class="heart-decoration">💕</div>
+    </div>
+    
+    <div class="canvas-container">
+        <canvas width="600" height="400"></canvas>
+        <div class="canvas-label">Nossa Flor Especial</div>
+    </div>
+
+<script>
+	var screen = document.querySelector('canvas');
+	var brush = screen.getContext('2d');
+
+	// Céu com gradiente suave
+	var gradient = brush.createLinearGradient(0, 0, 0, 400);
+	gradient.addColorStop(0, '#e8f4f8');
+	gradient.addColorStop(1, '#f0f8f0');
+	brush.fillStyle = gradient;
+	brush.fillRect(0, 0, 600, 400);
+
+	// Chão
+	brush.fillStyle = '#95a5a6';
+	brush.fillRect(0, 395, 600, 5);
+
+	function drawCircle(x, y, radius, color) {
+		brush.fillStyle = color;
+		brush.beginPath();
+		brush.arc(x, y, radius, 0, 2*Math.PI);
+		brush.fill();
+	}
+
+	// Flor com cores suaves
+	drawCircle(300, 200, 35, '#8b7355'); // Centro da flor
+	drawCircle(300, 150, 25, '#f4d03f'); // Pétala superior
+	drawCircle(340, 160, 25, '#f39c12'); // Pétala superior direita
+	drawCircle(350, 200, 25, '#f4d03f'); // Pétala direita
+	drawCircle(340, 240, 25, '#f39c12'); // Pétala inferior direita
+	drawCircle(300, 250, 25, '#f4d03f'); // Pétala inferior
+	drawCircle(260, 240, 25, '#f39c12'); // Pétala inferior esquerda
+	drawCircle(250, 200, 25, '#f4d03f'); // Pétala esquerda
+	drawCircle(260, 160, 25, '#f39c12'); // Pétala superior esquerda
+
+	// Caule + Folha
+	brush.fillStyle = '#7f8c8d';
+	brush.fillRect(297, 270, 6, 130);
+
+	// Folhas
+	drawCircle(313, 315, 12, '#95a5a6');
+	drawCircle(287, 340, 10, '#95a5a6');
+	drawCircle(310, 370, 8, '#95a5a6');
+
+	// Adicionar algumas estrelas suaves no céu
+	brush.fillStyle = '#bdc3c7';
+	for(let i = 0; i < 15; i++) {
+		let x = Math.random() * 600;
+		let y = Math.random() * 200;
+		drawCircle(x, y, 1, '#bdc3c7');
+	}
+</script>
+
+<div class="memorias"> 
+    <h1>Aqui está uma caixinha de memórias nossas</h1>
+    <p class="memorias-subtitle">Sempre veja esses momentos com muito carinho assim como eu os vejo!</p>
+    
+    <div class="container-esquerdo">
+        <img src="amor/c95e2bd5-5222-41af-adab-dca560d37320.jpg" alt="Memória Especial 1">
+        <p>Aqui foi quando te levei pra conhecer o pessoal da minha casa pela primeira vez.
+            Eu lembro direitinho da sensação… você estava tão linda com aquela saia e a blusinha branca.
+            Eu estava nervoso, mas ao mesmo tempo feliz demais por te apresentar pra quem faz parte da minha vida.
+            Foi um dia simples, mas que guardo com muito carinho no coração. </p>
+    </div>
+    
+    <div class="container-direito">
+        <img src="amor/DF6E55C6-A2B9-41E4-8B7F-6100DAF32244.jpg" alt="Memória Especial 2">
+        <p>Esse foi um dos primeiros presentes que você me deu depois que começamos a namorar, e eu achei muito foda por ser literal o sonicKKKKKKKKKKK.
+            Parece bobo, mas pra mim foi muito especial.
+            Desde aquele dia, carrego esse presente comigo em todas as mudanças.
+            É como se eu levasse um pedacinho seu junto comigo onde quer que eu vá. </p>
+    </div>
+    
+    <div class="container-esquerdo">
+        <img src="amor/IMG_1899.jpg" alt="Memória Especial 3">
+        <p>O dia que você veio pra casa só pra jogar The Sims comigo kkkkkk.
+            Eu achei tão engraçado e ao mesmo tempo tão bom.
+            Porque, sinceramente, não importa o que a gente faça porque se estou com você, tudo fica perfeito. </p>
+    </div>
+    
+    <div class="container-direito">
+        <img src="amor/IMG_2043.jpg" alt="Memória Especial 4">
+        <p>Um dos dias mais especiais pra mim…
+            Eu sinto que esse foi o nosso primeiro date de verdade.
+            A gente se divertiu tanto, riu de coisas bobas e aproveitou cada segundo.
+            Lembro do quanto fiquei feliz nesse dia e do quanto pensei que eu te amava.</p>
+    </div>
+    <div class="container-esquerdo">
+        <img src="amor/IMG_2657.jpg" alt="Memoria especial 5">
+        <p>O aniversário do seu tio, o dia que conheci grande parte da sua família.
+            Eu fiquei meio perdido no começo, mas você me fazia me sentir em casa.
+            Foi especial pra mim estar com você e compartilhar um pedacinho do seu mundo.</p>
+    </div>
+    <div class="container-direito">
+        <img src="amor/IMG_2986.jpg" alt="Memoria especial 6">
+        <p>Nossa primeira viagem pra praia, tão novinhos, né? 😂
+            Foi meio conturbado, mas foi tão bom viver isso ao seu lado.
+            Esse dia me fez ter certeza de que quero criar muitas memórias assim com você.
+            E pode ter certeza: a gente ainda vai viajar muito amor.</p>
+        
+    </div>
+    <div class="container-esquerdo">
+        <img src="amor/IMG_2497.jpg" alt="Memoria especial 7">
+        <p>Um dia perfeito no pesque-pague.
+            Piscina, trilha, pega-pega, comida boa. E você.
+            Não foi só divertido, foi inesquecível.</p>
+    </div>
+    <div class="container-direito">
+        <img src="amor/IMG_2881.jpg" alt="memoria especial 8">
+        <p>KKKKKKKKKKKKKKKKKKKK essa foto é uma das minhas favoritas
+            Não sei explicar, mas toda vez que vejo, sinto de novo o quanto a gente se diverte junto. </p>
+        
+    </div>
+    <div class="container-esquerdo">
+        <img src="amor/A49D52A0-AD0B-4FC2-A815-AE1D645F2B90.jpg" alt="memoria especial 9">
+        <p> Uma das nossas melhores fotos, sério.
+            É impossível olhar pra ela e não sorrir.
+            Não é só porque estamos lindos, mas porque dá pra sentir o amor estampado no nosso rosto.</p>
+
+    </div>
+    <div class="container-direito">
+        <img src="amor/IMG_2853.jpg" alt="memoria especial 10">
+        <p>KKKKKKKKKKKKKKKK A gente tinha ido ao shopping e depois passamos na casa do seu tio pra assistir juntos.
+            Foi simples, mas um dos dias que guardo com carinho</p>
+        
+    </div>
+    <div class="container-esquerdo">
+        <img src="amor/IMG_2674.PNG" alt="">
+        <p></p>Um desenho que fiz de você num app kkkkk.
+        Eu sei que pra você não ficou parecido, mas pra mim estava igualzinho.
+        É engraçado, mas fazer isso foi só mais uma forma de te ter um pouco mais perto de mim.</p>
+        
+        
+    </div>
+    <div class="container-direito">
+        <img src="amor/IMG_3004.jpg" alt="">
+        <p>Nossa viagem foi longa ne?
+            Até te gravar dormindo foi engraçado demais KKKKKKKK.
+            Sempre que ouço Travis Scott lembro desse dia.
+            Essas lembranças ficam pra sempre comigo.</p>
+ 
+        
+    </div>
+    <div class="container-esquerdo">
+        <img src="amor/Screenshot 2025-08-31 222117.png" alt="memoria especial 13">
+        <p>KKKKKKKKKKKKKKKKKKK hector burro foi de fuder ta, nem fiz nada aff. Temos que terminar a casa da barbie um dia ok</p>
+        
+    </div>
+    <div class="container-direito">
+        <img src="amor/IMG_3795.jpg" alt="memoria especial 14">
+        <p> a foto mais atual juntos. so de ver impossivel eu tenho saudade.....</p>
+    </div>
+</div>
+
+<div class="declaracao"><p>Amor, Eu nao sei se consigo colocar em palavras tudo o que sinto por você. Eu te amo. E não é um “eu te amo” qualquer, desses que se fala por costume, que qualquer um pode falar. É um “eu te amo” que carrega cada riso, cada abraço, cada momento que a gente viveu juntos. Sou uma pessoa de atitudes, uma pessoa que coleciona momentos e que com isso eu consigo ser feliz. Atitudes que mostram que vc é minha, que vc pode ser feliz comigo, uma declaracao, uma postagem, uma risada, um sorriso. Tudo isso conta. Eu Te amo no silêncio, quando só fico te olhando e pensando na sorte que tenho por ter você, e voce nao tem nocao disso . Eu Te amo quando brigamos, porque mesmo no meio da raiva, eu sei que não quero ninguém além de você. EU te amo quando acordo e penso no futuro, porque em todos os meus planos, você está lá. Futuro que fiz e foi exclusivo pra vc. E vou fazer tudo apenas com vc Quero que você é minha paz, minha bagunça, minha melhor escolha todos os dias. Eu sei que às vezes posso falhar, mas nunca duvide do que sinto. E eu estou me esforcando para melhorar todos os dias. Eu te amo com tudo o que sou, com tudo o que tenho, e quero continuar te amando por cada dia que vier. Obrigado por ser voce. Por existir. Por estar comigo. Eu te amo Gabriella Oliveira de Lima, eu te amo por voce ser voce, e por voce me entender e poder me divertir sempre. <3</p></div>
+
+<div class="footer">
+    <p>Feito com muito amor para você</p>
+    <p>Te amo infinitamente!</p>
+</div>
+
+</body>
+</html>
